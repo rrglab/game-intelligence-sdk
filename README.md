@@ -18,4 +18,7 @@ python examples/demo.py
 
 Python 3.11+. No runtime dependencies. Does not read, import or execute candidate code, verify digest contents, qualify agents for competition, or provide a sandbox. Publisher-side verification is required. The private companion engine and customer lab are not included.
 
-MIT.
+[RSAL 1.0](LICENSE), source-available.
+
+## Licensing (prospective)
+[RSAL 1.0](LICENSE): up to two commercial human users free; from the third a commercial license is required. AI agents do not count. Prior MIT grants remain valid. [Paid subscriptions](https://github.com/rrglab/rrglab/blob/main/COMMERCIAL-SUBSCRIPTION-POLICY.txt).
